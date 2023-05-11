@@ -8,3 +8,5 @@ First, click 'Open Config', and navigate to the Content folder of Continuum Laun
 From there, you can add games, edit their names and other information, and set up Xenia configurations per game. To import the game's name, Title ID, and icon, click the 'Import...' button. (Note that this only works with an unextracted, GoD file from an Xbox 360 console) To access additional settings, click the 'More...' button on the right side of the window. From here, you can edit Xenia settings for the game, add additional executables, and edit the game's icon.
 
 Once satisfied with your config file, you can open and use Continuum Launcher. If you run into any bugs or problems, please open an Issue on GitHub.
+
+See the [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ) for more information
