@@ -1,4 +1,5 @@
 # Building Continuum Launcher/Companion
+
 Continuum Launcher and Companion were made with Visual Studio 2022 under .NET 6.0. Additionally, Continuum Launcher requires MonoGame 3.8 and Continuum Companion is a Windows Form Application.
 
 Both VS Projects are part of the same solution, for easier access.
