@@ -1,4 +1,5 @@
 # Getting Started with Continuum Launcher
+
 Continuum Launcher is split into two applications, the launcher application (Continuum Launcher\XeniaLauncher.exe) and a Companion application (Continuum Companion\XLCompanion) for setting up the launcher.
 
 In order to use the Launcher, you must first set up a config file in Continuum Companion.
