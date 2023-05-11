@@ -1,0 +1,22 @@
+# Continuum Launcher FAQ
+
+## What games can be launched from Continuum?
+Any Xbox 360 game that Xenia can launch can be launched from Continuum.
+
+## Whenever I open Continuum Launcher, no games load. What happened?
+Whether a config file was never created, or was deleted, the Launcher can no longer access a config file with games imported. Find your config file or create a new one in Continuum Companion
+
+## Games displayed in the Manage Data window don't seem to have the right file sizes
+Currently, the Manage Data window only checks subdirectories and files adjacent to the game file. This means that any game content (Title updates, DLC, etc) not in the same directory as the game will NOT be counted in the file size
+
+## I deleted a file in the Manage Data window, but it still appears when I click the game again
+In order for recent deletions to be represented in the Manage Data window, you must refresh the window. Simply close out of the window and reopen it
+
+## The date and time isn't in a format I like. Can I change it?
+Yes! Click on the date and/or time and it will change to military time or the day/month/year format, respectively
+
+## Loading the Manage Data window seems to take a long time
+On the main screen, wait until the storage information fades in on the bottom right of the screen. Click on it, and it will disable refreshing that information whenever the Manage Data window is opened. It will now load much faster
+
+## What are the requirements to run Continuum Launcher
+If you can run a game in Xenia, you can run Continuum. That being said, Continuum only runs on Windows currently
