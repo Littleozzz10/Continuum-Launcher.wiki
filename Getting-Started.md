@@ -1,6 +1,6 @@
 # Getting Started with Continuum Launcher
 
-Continuum Launcher is split into two applications, the launcher application (Continuum Launcher\XeniaLauncher.exe) and a Companion application (Continuum Companion\XLCompanion) for setting up the launcher.
+Continuum Launcher is split into two applications, the launcher application (Continuum Launcher\XeniaLauncher.exe) and a Companion application (Continuum Companion\XLCompanion) for setting up the launcher. Downloading a GitHub release of Continuum provides you with both of these applications. Continuum may be flagged as a virus, this is a false positive. Continuum just isn't signed and isn't "commonly downloaded". Building and running from the code is always an option as well. 
 
 In order to use the Launcher, you must first set up a config file in Continuum Companion.
 
@@ -16,4 +16,4 @@ Once satisfied with your config file, you can open and use Continuum Launcher. I
 <img width="860" alt="Screenshot 2023-05-11 115657" src="https://github.com/Littleozzz10/Continuum-Launcher/assets/41541673/ddca6f64-d107-43fe-98ba-8fe4f5906cde">
 
 
-See the [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ) for more information
+See the [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ) for more information.
