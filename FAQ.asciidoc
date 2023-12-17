@@ -1,25 +1,40 @@
 # Continuum Launcher FAQ
 
 ## What games can be launched from Continuum?
-Any Xbox 360 game that Xenia can launch can be launched from Continuum.
+Any Xbox 360 title that Xenia can launch can be launched using Continuum.
 
 ## Whenever I open Continuum Launcher, no games load. What happened?
-Whether a config file was never created, or was deleted, the Launcher can no longer access a config file with games imported. Find your config file or create a new one in Continuum Companion. This currently can be done by clicking the "Open Config" button, closing the prompt, and clicking the "Xenia Canary" label text until a new prompt appears. From there, choose a location to save the new config file.
+Your config file may have been reset somehow. If you have any backups of the config file (highly recommended), restore it to the 'Content' folder and ensure it is named "XLConfig.txt"
 
-## Games displayed in the Manage Data window don't seem to have the right file sizes
-Currently, the Manage Data window only checks subdirectories and files adjacent to the game file. This means that any game content (Title updates, DLC, etc) not in the same or an adjacent directory as the game will NOT be counted in the file size.
+## Continuum crashes on startup or never starts
+This usually means there is no config file, the config file has been corrupted, or all games were deleted by the user. Restore the config file from a backup, or download the templates file from the main release and use the XLConfig.txt file provided.
 
 ## I deleted a file in the Manage Data window, but it still appears when I click the game again
-In order for recent deletions to be represented in the Manage Data window, you must refresh the window. Simply close out of the window and reopen it.
+In order for recent deletions or additions to be represented in the Manage Data window, you must refresh the window. Simply close out of the window and reopen it.
+
+## How do I switch Categories and Sort my games?
+To switch Categories, use the Ctrl keys, LB or RB on an Xbox controller, or click on the Category name at the top of the dashboard. To Sort games, use the Shift keys, Y on an Xbox controller, or click the Sort text in the top right corner of the dashboard.
 
 ## Every time I open the Manage Data window, it says there was an error and it doesn't open. What's wrong?
 Likely, a game file is missing/inaccessible at its provided location, and in its current form, Continuum Launcher is not equipped to handle missing game files.
+
+## Do individual executables/XEXs have unique settings?
+No, they do not. They use the same settings as their parent game.
 
 ## The date and/or time isn't in a format I like. Can I change it?
 Yes! Click on the date and/or time and it will change to military time or the day/month/year format, respectively.
 
 ## Loading the Manage Data window seems to take a long time
-On the main screen, wait until the storage information fades in on the bottom right of the screen. Click on it, and it will disable refreshing that information whenever the Manage Data window is opened. It should now load much faster.
+On the main screen, wait until the storage information fades in on the bottom right of the screen. Click on it, and it will disable refreshing that information whenever the Manage Data window is opened. It may load faster now.
 
-## What are the requirements to run Continuum Launcher
-If you can run a game in Xenia, you can run Continuum. That being said, Continuum only runs natively on Windows currently, due to using Windows Forms for the Companion.
+## I can't seem to import DLC or Title Updates, what's wrong?
+First, ensure that 'xenia-vfs-dump.exe' is present in the Apps\Dump directory. If so, make sure that Continuum's 'Consolidate Saves' option is enabled (Menu -> Launcher Options -> Xenia Settings). Also note that Continuum only imports content into Xenia Canary, not Xenia Master. If issues persist, make a GitHub issue with details and it will be reviewed.
+
+## Does the Prefer Canary setting do anything?
+The short answer is no. The long answer is that it's a leftover remnant of an older version of Continuum, and will be replaced in following updates with a more useful feature.
+
+## A game isn't working! What's wrong with this broken launcher???
+If Xenia can't run a game well, or your computer isn't powerful enough to run it, there is nothing that can be done to fix it. If a specific game isn't being launched from Continuum, and Xenia is never opening, make a GitHub issue in this repository with details.
+
+## What are the requirements to run Continuum Launcher?
+If you can run a game in Xenia, you can run Continuum. That being said, Continuum only runs natively on Windows currently.
