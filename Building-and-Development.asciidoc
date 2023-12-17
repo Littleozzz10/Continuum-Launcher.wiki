@@ -2,8 +2,6 @@
 
 Continuum Launcher was made with Visual Studio 2022 under .NET 6.0. Additionally, Continuum Launcher requires MonoGame 3.8.
 
-Both VS Projects are part of the same solution, for easier access.
-
 ## Additional Notes
 
 Windows may not run Continuum's code if downloaded from a web browser. If cloning the Continuum-Launcher repository is not an option, the following solution can be tried: In the downloaded repository, navigate to "Continuum Launcher\.config" and go to the Properties of the "dotnet-tools" file. Click the Unblock button at the bottom of the window.
