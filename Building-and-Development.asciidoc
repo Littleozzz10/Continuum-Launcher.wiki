@@ -1,15 +1,11 @@
 # Building Continuum Launcher/Companion
 
-Continuum Launcher and Companion were made with Visual Studio 2022 under .NET 6.0. Additionally, Continuum Launcher requires MonoGame 3.8 and Continuum Companion is a Windows Form Application.
+Continuum Launcher was made with Visual Studio 2022 under .NET 6.0. Additionally, Continuum Launcher requires MonoGame 3.8.
 
 Both VS Projects are part of the same solution, for easier access.
 
 ## Additional Notes
 
-Windows will not run Continuum's code if downloaded from a web browser. If cloning the Continuum-Launcher repository is not an option, there are two solutions, one for the Launcher, and one for Companion:
+Windows may not run Continuum's code if downloaded from a web browser. If cloning the Continuum-Launcher repository is not an option, the following solution can be tried: In the downloaded repository, navigate to "Continuum Launcher\.config" and go to the Properties of the "dotnet-tools" file. Click the Unblock button at the bottom of the window.
 
- - For Continuum Launcher: In the cloned repository, navigate to "XeniaLauncher\.config" and go to the Properties of the "dotnet-tools" file. Click the Unblock button at the bottom of the window.
-
- - For Continuum Companion, you must run a Powershell script to unblock the entire XLCompanion folder. The script: "[Directory name] -r | unblock-file"
-
-In order to build both applications with downloaded code, both of these must be done. Because of this, it is highly recommended to just locally clone the repository instead.
+If attempting to build and encountering issues, contact Littleozzz10 for assistance.
