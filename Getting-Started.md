@@ -75,4 +75,4 @@ Clicking on the new 'Imported DLC' item will allow you to delete it. The same pr
 
 ### Additional Notes
 
-See the [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ) for more information.
+See the [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ) for more information, or alternatively, this [YouTube video](https://www.youtube.com/watch?v=23dU4gZI3bE).
