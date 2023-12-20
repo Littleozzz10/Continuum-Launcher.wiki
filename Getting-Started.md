@@ -33,7 +33,7 @@ Note that any window in Continuum can be closed with the same keys/buttons used 
 
 <img width="862" alt="image" src="https://github.com/Littleozzz10/Continuum-Launcher/assets/41541673/efd6e1f8-6702-4909-986d-bc010ef4dcb7">
 
-However, there's still a blank game leftover. Once a game has been added, this placehold game can be removed without issue. To do so, click on the placeholder game. This will take you to the launch screen:
+However, there's still a blank game leftover. Once a game has been added, this placeholder game can be removed without issue. To do so, click on the placeholder game. This will take you to the launch screen:
 
 <img width="862" alt="image" src="https://github.com/Littleozzz10/Continuum-Launcher/assets/41541673/3909dbba-14f4-40f9-b66f-deddd6b25e70">
 
