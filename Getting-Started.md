@@ -1,3 +1,7 @@
+## NOTE: This page is outdated as of August 25, 2024. Please use v1.2's interactive Tutorials in place of this guide.
+
+This guide is accurate up through v1.1.0 Beta 4
+
 # Getting Started with Continuum Launcher
 
 Quick Note: Continuum may be flagged as a virus, this is a false positive. Continuum just isn't signed and isn't "commonly downloaded". Building and running from the code is always an option as well.
