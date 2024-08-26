@@ -4,7 +4,9 @@ Wiki links:
 
 [Window Glossary (v1.2 compliant)](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Window-Glossary)
 
-[Getting Started](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Getting-Started)
+[Adding Games (v1.2 compliant)](https://github.com/Littleozzz10/Continuum-Launcher/wiki/STFS-Folder-Import-Info)
+
+[Getting Started (Outdated)](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Getting-Started)
 
 [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ)
 
