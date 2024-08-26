@@ -71,10 +71,10 @@ Edit Icon Filepath: Edits the game's Icon filepath
 # Menu (Right-click in game selection screen)
 
 ## "Add a Game"
-See the Adding Games page for more info
+See the [Adding Games](https://github.com/Littleozzz10/Continuum-Launcher/wiki/STFS-Folder-Import-Info) page for more info
 
 ### STFS Folder Import
-The better import lol. See above for link to help.
+The better import. See above for link to help.
 
 ### Manual Import
 Manually import a game, providing a name and direct filepath.
@@ -82,7 +82,7 @@ Manually import a game, providing a name and direct filepath.
 ## Launcher Options
 Sound Volume: Change Continuum's sound effect volume
 
-UI Theme: Change Continuum's active Theme. See here for how to add custom Themes.
+UI Theme: Change Continuum's active Theme. See [here](https://github.com/Littleozzz10/Continuum-Launcher/wiki/How-to-Add-Custom-Themes) for how to add custom Themes.
 
 Show Compat Prompt: Changes when Continuum will show the Compatibility Prompt after launching a game
 
