@@ -1,6 +1,6 @@
 # Building Continuum Launcher/Companion
 
-Continuum Launcher was made with Visual Studio 2022 under .NET 6.0. Additionally, Continuum Launcher requires MonoGame 3.8.
+Continuum Launcher was made with Visual Studio 2022 under .NET 8.0. Additionally, Continuum Launcher requires MonoGame 3.8.
 
 ## Additional Notes
 
