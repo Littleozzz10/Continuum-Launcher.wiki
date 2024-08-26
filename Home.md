@@ -2,6 +2,8 @@ Welcome to the Continuum-Launcher wiki!
 
 Wiki links:
 
+[Window Glossary (v1.2 compliant)](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Window-Glossary)
+
 [Getting Started](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Getting-Started)
 
 [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ)
