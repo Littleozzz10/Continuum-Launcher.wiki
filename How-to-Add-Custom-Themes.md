@@ -1,4 +1,4 @@
-For this, you will need to create your own Theme file or use a premade one. These can be found in the latest release of Continuum.
+For this, you will need to create your own Theme file or use a premade one. These can be found as an additional ZIP file in the latest release of Continuum.
 
 First, enter Continuum's Content folder:
 
