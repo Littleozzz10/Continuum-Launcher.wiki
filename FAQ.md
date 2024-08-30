@@ -15,6 +15,12 @@ This usually means there is no config file, the config file has been corrupted, 
 ## I think I've found a bug, how can I report it?
 You can open an Issue on GitHub. Please also upload any applicable log files as well, as that will greatly help. Thank you for helping to make Continuum even better!
 
+## Can Continuum automatically recognize Cover Art for games?
+It can, if properly structured. To fit in with normal Xbox 360 folder structure, if cover art is located in a "_covers" folder in the directory *before* the game file, and the artwork itself is named "cover0.jpg", Continuum should recognize the file and load it in on the next restart.
+
+## A Xenia setting I want isn't in any settings menu. How can I apply that setting?
+In the Launch Settings menu (found by clicking the "Manage Game" button before launching), there is a button in the bottom-right corner called "Additional Parameters". Here, you can add additional command line arguments that will be passed to Xenia whenever this game is launched. A list of those arguments can be found [here](https://github.com/xenia-canary/xenia-canary/wiki/Options).
+
 ## I deleted a file in the Manage Data window, but it still appears when I click the game again
 In order for recent deletions or additions to be represented in the Manage Data window, you must refresh the window.
 
