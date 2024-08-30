@@ -3,6 +3,9 @@
 ## What games can be launched from Continuum?
 Any Xbox 360 title that Xenia can play can be launched using Continuum.
 
+## What input devices work with Continuum?
+You can use a mouse, keyboard, or XInput-compatible gamepad/controller to navigate Continuum. If the controller works with Continuum, there is a high chance it will also work in Xenia, and vice versa.
+
 ## Whenever I open Continuum Launcher, no games load. What happened?
 Your config file may have been reset somehow. If you have any backups of the config file (highly recommended), restore it to the 'Content' folder and ensure it is named "XLConfig.txt"
 
@@ -22,7 +25,7 @@ To switch Categories, use the Ctrl keys, LB or RB on an Xbox controller, or clic
 Likely, a game file is missing/inaccessible at its provided location. Either return the game file to it's previous location, or update it's location in the Game Filepaths window in that game's settings.
 
 ## Do individual executables/XEXs have unique settings?
-No, they do not. They use the same settings as their parent game.
+No, they do not at this time. They use the same settings as their parent game.
 
 ## The date and/or time isn't in a format I like. Can I change it?
 Yes! Click on the date and/or time and it will change to military time or the day/month/year format, respectively.
