@@ -22,9 +22,9 @@ For more information, including what GoD format and folder structure looks like,
 Continuum Launcher supports installing DLC and Title Updates to Xenia Canary. The third interactive Tutorial covers the Data Management window, and if you have accessible DLC and/or Title Update files, navigate to them in the Data Management window and Install them. It's that simple!
 
 ## Custom Themes
-The latest version of Continuum, v1.2, adds support for custom Themes. Some custom Themes can be found in the latest release of Continuum, and information on how to add them can be found on [this](https://github.com/Littleozzz10/Continuum-Launcher/wiki/How-to-Add-Custom-Themes) page.
+The latest version of Continuum, v1.2, adds support for custom Themes. Some custom Themes can be found in the latest release of Continuum, and information on how to add them can be found on [this](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Adding-Custom-Themes) page.
 
-Additionally, you can modify the "XLTheme.txt" file that these custom Themes use to create your own custom Theme! If you feel you have created a good/unique Theme, contact Littleozzz10 if you want your Theme to be bundled in the next batch of custom Themes.
+Additionally, you can modify the "XLTheme.txt" file that these custom Themes use to create your own custom Theme! [This](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Creating-Custom-Themes) page will guide you in making your own Themes. If you feel you have created a good/unique Theme, contact Littleozzz10 if you want your Theme to be bundled in the next batch of custom Themes.
 
 ## Further Information
 For further information, visit the [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ) page, or look through the [Window Glossary](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Window-Glossary).
