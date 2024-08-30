@@ -14,6 +14,8 @@ If you're new here, be sure to visit the [Getting Started](https://github.com/Li
 
 [Applying Custom Themes](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Adding-Custom-Themes)
 
+[Creating Custom Themes](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Creating-Custom-Themes)
+
 [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ)
 
 [Building and Development](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Building-and-Development)
