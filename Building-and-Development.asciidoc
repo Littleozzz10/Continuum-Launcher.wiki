@@ -6,4 +6,6 @@ Continuum Launcher was made with Visual Studio 2022 under .NET 8.0. Additionally
 
 Windows may not run Continuum's code if downloaded from a web browser. If cloning the Continuum-Launcher repository is not an option, the following solution can be tried: In the downloaded repository, navigate to "Continuum Launcher\.config" and go to the Properties of the "dotnet-tools" file. Click the Unblock button at the bottom of the window.
 
+Also note that pull requests may not always be approved, even if it's good content, since this is a personal project. The exception will be valid database edits, which anybody can do, regardless of code experience!
+
 If attempting to build and encountering issues, contact Littleozzz10 for assistance.
