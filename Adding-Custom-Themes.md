@@ -10,4 +10,26 @@ Additionally, a "theme.png" file can be added as a thumbnail.
 
 <img width="1148" alt="image" src="https://github.com/user-attachments/assets/7f53cbcc-5bbe-4efa-9967-beb1f4b83a3c">
 
+### Creating Your Own Themes
 Visit [this](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Creating-Custom-Themes) page for information on how to create your own custom Themes.
+
+# Theme Gallery
+These Themes are already in the downloadable Theme pack found with the latest release of Continuum Launcher (in order of creation):
+
+## Dark Xenon
+![Dark Xenon](https://github.com/user-attachments/assets/7b3c6f87-ae3f-418d-9ba5-0cc4e00714f3)
+
+## Fractured Ice
+![Fractured Ice](https://github.com/user-attachments/assets/c4f3a494-4da5-446c-9f8c-bac5ef3c7fc6)
+
+## Dark Red Test
+![Dark Red Test](https://github.com/user-attachments/assets/51dbfa85-db4f-44b2-b7d4-ebac2360017d)
+
+## Vegas
+![Vegas](https://github.com/user-attachments/assets/08150752-ea3c-4cfe-9843-0f498dde6375)
+
+## Deluxe
+![Deluxe](https://github.com/user-attachments/assets/22d75373-55a7-4dbf-bba8-c8270453f0b2)
+
+## OG
+![OG](https://github.com/user-attachments/assets/37ee709c-76b7-41a8-bc17-3b9dd7ef7de6)
