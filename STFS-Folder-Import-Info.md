@@ -1,3 +1,14 @@
+# What Does an STFS Folder Import Do?
+With an STFS Folder Import, the following information is obtained from valid files:
+ - Game Title (As the Xbox 360 saw it)
+ - Title ID (Required to use Continuum's game database)
+ - Game Icon (Saved to the IconData folder)
+ - Alternate Executables, including extra discs for multi-disc games and demos
+ - Cover art in an _covers folder, named "cover0.jpg"
+ - Kinect status (Used to warn about importing games that require Kinect, as Xenia doesn't have Kinect support)
+
+Almost all of this is possible with a Manual Import, but all the data has to be provided yourself.
+ 
 # How to do an STFS Folder Import
 First, click this button in Continuum (Under the "Add a Game" button):
 
