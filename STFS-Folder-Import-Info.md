@@ -24,6 +24,14 @@ Heading over to File Explorer, this is the directory we want the path of:
 
 Content files are inside these folders -- this is how files will appear off an unmodified Xbox 360. Do not change these folder names, but feel free to change the Title ID to any name, like how this example renamed the folder to "Forza Motorsport 2".
 
+For reference, this is what the inside of one of these folders looks like:
+
+<img width="529" alt="image" src="https://github.com/user-attachments/assets/90d95d3f-6958-4aea-8f75-5aab7917d808">
+
+And other types of content, like DLC or XBLA games:
+
+<img width="527" alt="image" src="https://github.com/user-attachments/assets/52061b64-c631-4851-83bb-5d78022032e6">
+
 Additionally, a folder named "_covers" with a file inside named "cover0.jpg" will automatically be imported with an STFS Folder Import.
 
 Now, copy the filepath in the address bar. In the example's case, it would be "P:\360 Stuff\Content\0000000000000000\Forza Motorsport 2". You can paste this into Continuum with Ctrl+V.
