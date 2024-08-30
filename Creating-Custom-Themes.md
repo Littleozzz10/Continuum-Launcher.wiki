@@ -1,6 +1,6 @@
 Custom Theme files for Continuum Launcher can be found in the latest release of Continuum.
 
-Editing these are a great way to get started making custom Themes. All of the Theme's colors are found in the "XLTheme.txt" file, whereas the thumbnail is "theme.png". See [this](https://github.com/Littleozzz10/Continuum-Launcher/wiki/How-to-Add-Custom-Themes) page to add custom Themes.
+Editing these are a great way to get started making custom Themes. All of the Theme's colors are found in the "XLTheme.txt" file, whereas the thumbnail is "theme.png". See [this](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Adding-Custom-Themes) page to add custom Themes.
 
 ### Editing the XLTheme.txt file
 First off, this is what the XLTheme file for the "Dark Xenon" theme looks like:
