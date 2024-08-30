@@ -1,6 +1,6 @@
 # Xenia Downloads
 
-[Xenia Master](https://github.com/xenia-project/release-builds-windows/releases), and the extraction tool (VFS Dump) can also be found here
+[Xenia Master](https://github.com/xenia-project/release-builds-windows/releases), and the extraction tool (VFS Dump) can also be found here. The extraction tool is required for game file extraction and for importing DLC and Title Updates.
 
 [Xenia Canary](https://github.com/xenia-canary/xenia-canary/releases)
 
