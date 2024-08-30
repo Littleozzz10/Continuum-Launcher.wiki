@@ -19,7 +19,7 @@ V-Sync: Enables Xenia's V-Sync option.
 
 Renderer: Changes the Renderer Xenia will use.
 
-"Additional Parameters": Opens a text input window to add additional command line parameters to use when launching Xenia
+"Additional Parameters": Opens a text input window to add additional command line parameters to use when launching Xenia. See [here](https://github.com/xenia-canary/xenia-canary/wiki/Options) for a list of parameters. Note that Canary-only parameters may not allow you to launch Xenia Master while they are enabled.
 
 ## "Database Lookup"
 Will open one of the following windows:
