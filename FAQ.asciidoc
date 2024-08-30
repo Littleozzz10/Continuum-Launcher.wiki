@@ -18,6 +18,9 @@ You can open an Issue on GitHub. Please also upload any applicable log files as 
 ## I deleted a file in the Manage Data window, but it still appears when I click the game again
 In order for recent deletions or additions to be represented in the Manage Data window, you must refresh the window.
 
+## Is there a faster way to put filepaths into a Text window?
+Yes! You can paste with Ctrl+V.
+
 ## How do I switch Categories and Sort my games?
 To switch Categories, use the Ctrl keys, LB or RB on an Xbox controller, or click on the Category name at the top of the dashboard. To Sort games, use the Shift keys, Y on an Xbox controller, or click the Sort text in the top right corner of the dashboard.
 
