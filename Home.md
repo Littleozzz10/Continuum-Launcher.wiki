@@ -12,7 +12,7 @@ If you're new here, be sure to visit the [Getting Started](https://github.com/Li
 
 [Adding Games (with info on STFS Folder Imports)](https://github.com/Littleozzz10/Continuum-Launcher/wiki/STFS-Folder-Import-Info)
 
-[Applying Custom Themes](https://github.com/Littleozzz10/Continuum-Launcher/wiki/How-to-Add-Custom-Themes)
+[Applying Custom Themes](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Adding-Custom-Themes)
 
 [FAQ](https://github.com/Littleozzz10/Continuum-Launcher/wiki/FAQ)
 
