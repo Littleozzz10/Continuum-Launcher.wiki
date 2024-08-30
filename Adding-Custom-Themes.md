@@ -9,3 +9,5 @@ Here, you can paste or create an "XLTheme.txt" file. If valid, you can start Con
 Additionally, a "theme.png" file can be added as a thumbnail.
 
 <img width="1148" alt="image" src="https://github.com/user-attachments/assets/7f53cbcc-5bbe-4efa-9967-beb1f4b83a3c">
+
+Visit [this](https://github.com/Littleozzz10/Continuum-Launcher/wiki/Creating-Custom-Themes) page for information on how to create your own custom Themes.
