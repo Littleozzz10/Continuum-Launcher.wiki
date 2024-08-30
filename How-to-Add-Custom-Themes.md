@@ -6,4 +6,6 @@ First, enter Continuum's Content folder:
 
 Here, you can paste or create an "XLTheme.txt" file. If valid, you can start Continuum and cycle through the UI Theme options until you reach a seventh option with a plain white icon. This will be your custom theme.
 
+Additionally, a "theme.png" file can be added as a thumbnail.
+
 <img width="1148" alt="image" src="https://github.com/user-attachments/assets/7f53cbcc-5bbe-4efa-9967-beb1f4b83a3c">
