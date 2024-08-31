@@ -11,4 +11,4 @@ These executables will need to be placed into Continuum's Apps folder, which sho
 Each executable needs to go into it's respective folder.
 
 # Continuum Downloads
-Latest Release [1.2.0 Beta 2](https://github.com/Littleozzz10/Continuum-Launcher/releases/tag/v1.2.0-Beta-2)
+Latest Release [1.2.01](https://github.com/Littleozzz10/Continuum-Launcher/releases/tag/v1.2.01)
